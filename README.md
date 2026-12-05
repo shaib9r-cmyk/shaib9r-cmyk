@@ -1,16 +1,41 @@
-## Hi there 👋
+# Shady Gamal
 
-<!--
-**shaib9r-cmyk/shaib9r-cmyk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Gaming community and Discord operations. I moderate and administer large servers, run staff teams, and handle player support at scale.
 
-Here are some ideas to get you started:
+Arabic native, English for work. Based in Alexandria, Egypt.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Communities I staff
+
+| Server | Members | My role |
+| --- | --- | --- |
+| Gangstar Mirage City Official | 388,835 | Regional Moderator, Arabic Moderator |
+| One State Middle East | 281,294 | Moderator, Events Team, Training Team |
+| Gangstar Mirage City Arabia Official | 139,007 | Admin |
+| One State North Africa | 51,123 | Responsible |
+
+Member counts are the size of the servers I staff, not growth I caused.
+
+## What I do
+
+**Moderation.** Violations and spam, fair rule enforcement, ticket and complaint handling, player-staff disputes, escalation to developers.
+
+**Community operations.** Server structure and channel design, staff hierarchy and shift schedules, recruiting and interviews, training new administrators.
+
+**Engagement.** Community events, feedback and bug tracking sheets, reports for the team.
+
+**Tools.** MEE6, Carl-bot, Dyno, Sapphire, YAGPDB and Wick. Google Sheets for tracking and reporting.
+
+## Path so far
+
+- **Gangstar Mirage City (Tencent)** - Admin and Gangs Manager, Jun 2026 to present.
+- **One State North Africa** - Helper, Senior Helper, Moderator, Administrator, Responsible. Feb to Jun 2026. Led the server (51,123 members) after four promotions in five months.
+- **One State Middle East** - Helper, Senior Helper, Moderator, plus Events Team and Training Team. Feb to Jun 2026.
+
+## Where to find me
+
+- Portfolio: https://shadygamal.surge.sh
+- LinkedIn: https://www.linkedin.com/in/shady-gamal-9887842b6
+- Email: shaib9r@gmail.com
+- Discord: admshady
+
+Open to community management, moderation and Discord operations roles, remote or in Alexandria.
