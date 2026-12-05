@@ -12,8 +12,9 @@ Arabic native, English for work. Based in Alexandria, Egypt.
 | One State Middle East | 281,294 | Moderator, Events Team, Training Team |
 | Gangstar Mirage City Arabia Official | 139,007 | Admin |
 | One State North Africa | 51,123 | Responsible |
+| عالم تانوى (Facebook) | 43,139 | Moderator |
 
-Member counts are the size of the servers I staff, not growth I caused.
+Member counts are the size of the communities I staff, not growth I caused.
 
 ## What I do
 
@@ -30,6 +31,7 @@ Member counts are the size of the servers I staff, not growth I caused.
 - **Gangstar Mirage City (Tencent)** - Admin and Gangs Manager, Jun 2026 to present.
 - **One State North Africa** - Helper, Senior Helper, Moderator, Administrator, Responsible. Feb to Jun 2026. Led the server (51,123 members) after four promotions in five months.
 - **One State Middle East** - Helper, Senior Helper, Moderator, plus Events Team and Training Team. Feb to Jun 2026.
+- **عالم تانوى (Facebook group)** - Moderator, Nov 2022 to present. Moderates a 43,139-member Arabic community.
 
 ## Where to find me
 
