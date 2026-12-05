@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-label="Shady Gamal - Discord Community and Game Operations - Alexandria, Egypt">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d1220"/>
+      <stop offset="55%" stop-color="#121a2c"/>
+      <stop offset="100%" stop-color="#18223a"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7aa2c8"/>
+      <stop offset="100%" stop-color="#4c6a8a"/>
+    </linearGradient>
+    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.6" fill="#8fa6c4" opacity="0.16"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="280" fill="url(#bg)"/>
+  <rect x="820" y="0" width="380" height="280" fill="url(#dots)"/>
+  <rect x="0" y="0" width="6" height="280" fill="url(#bar)"/>
+
+  <g fill="none" stroke="#6f88a8" stroke-opacity="0.35" stroke-width="1.5">
+    <rect x="905" y="86" width="230" height="108" rx="14"/>
+    <rect x="955" y="56" width="180" height="168" rx="16" stroke-opacity="0.18"/>
+  </g>
+  <g fill="#8fa6c4" opacity="0.55">
+    <circle cx="940" cy="120" r="4"/>
+    <circle cx="1020" cy="140" r="4"/>
+    <circle cx="1100" cy="120" r="4"/>
+    <circle cx="980" cy="168" r="4"/>
+    <circle cx="1060" cy="168" r="4"/>
+  </g>
+
+  <text x="72" y="122" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="62" font-weight="700" fill="#f2f4f8" letter-spacing="-1">Shady Gamal</text>
+  <text x="74" y="174" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="27" font-weight="500" fill="#a7b0c0">Discord Community &amp; Game Operations</text>
+
+  <g transform="translate(74,206)">
+    <path d="M9 0C4 0 0 4 0 9c0 6.4 9 17 9 17s9-10.6 9-17c0-5-4-9-9-9zm0 12.4A3.4 3.4 0 1 1 9 5.6a3.4 3.4 0 0 1 0 6.8z" fill="#7aa2c8" opacity="0.9"/>
+    <text x="28" y="18" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" fill="#8c97a8">Alexandria, Egypt</text>
+  </g>
+</svg>
