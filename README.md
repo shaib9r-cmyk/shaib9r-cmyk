@@ -6,13 +6,13 @@ Arabic native, English for work. Based in Alexandria, Egypt.
 
 ## Communities I staff
 
-| Server | Members | My role |
+| Community | Members | My role |
 | --- | --- | --- |
 | Gangstar Mirage City Official | 388,835 | Regional Moderator, Arabic Moderator |
 | One State Middle East | 281,294 | Moderator, Events Team, Training Team |
 | Gangstar Mirage City Arabia Official | 139,007 | Admin |
 | One State North Africa | 51,123 | Responsible |
-| عالم تانوى (Facebook) | 43,139 | Moderator |
+| Alam Tanawy (عالم تانوى, Facebook) | 43,139 | Moderator |
 
 Member counts are the size of the communities I staff, not growth I caused.
 
