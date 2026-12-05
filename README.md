@@ -28,7 +28,7 @@ Member counts are the size of the communities I staff, not growth I caused.
 
 ## Path so far
 
-- **Gangstar Mirage City (Tencent)** - Admin and Gangs Manager, Jun 2026 to present.
+- **Gangstar Mirage City, Level Infinite (Tencent)** - Admin and Gangs Manager, Jul 2026 to present.
 - **One State North Africa** - Helper, Senior Helper, Moderator, Administrator, Responsible. Feb to Jun 2026. Led the server (51,123 members) after four promotions in five months.
 - **One State Middle East** - Helper, Senior Helper, Moderator, plus Events Team and Training Team. Feb to Jun 2026.
 - **Alam Thanawy (عالم ثانوى, Facebook group)** - Moderator, Nov 2022 to present. Moderates a 43,139-member Arabic community.
