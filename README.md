@@ -6,6 +6,8 @@ Gaming community and Discord operations. I moderate and administer large servers
 
 Arabic native, English for work. Based in Alexandria, Egypt.
 
+**Proof of work:** screenshots from my own accounts showing my roles and permissions, in [community-work-proof](https://github.com/shaib9r-cmyk/community-work-proof).
+
 ## Communities I staff
 
 | Community | Members | My role | Link |
