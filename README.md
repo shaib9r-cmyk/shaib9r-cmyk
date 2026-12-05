@@ -33,7 +33,7 @@ Member counts are the size of the servers I staff, not growth I caused.
 
 ## Where to find me
 
-- Portfolio: https://shadygamal.surge.sh
+- Portfolio: https://shaib9r-cmyk.github.io/portfolio/
 - LinkedIn: https://www.linkedin.com/in/shady-gamal-9887842b6
 - Email: shaib9r@gmail.com
 - Discord: admshady
