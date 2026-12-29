@@ -14,7 +14,7 @@ Arabic native, English for work. Based in Alexandria, Egypt.
 | --- | --- | --- | --- |
 | Gangstar Mirage City Official | 388,835 | Regional Moderator, Arabic Moderator | [Discord](https://discord.gg/gangstarmiragecity) |
 | One State Middle East | 281,294 | Moderator, Events Team, Training Team | [Discord](https://discord.gg/osrpme) |
-| Gangstar Mirage City Arabia Official | 139,007 | Admin | [Discord](https://discord.gg/gangstarmcar) |
+| Gangstar Mirage City Arabia Official | 135,000 | Admin | [Discord](https://discord.gg/gangstarmcar) |
 | One State North Africa | 51,123 | Responsible | [Discord](https://discord.gg/osrpnaf) |
 | Alam Thanawy (عالم ثانوى, Facebook) | 43,139 | Moderator | [Facebook](https://www.facebook.com/share/g/1Fi9MupKAt/) |
 
